@@ -1,0 +1,19 @@
+name:net workflow | shell script
+
+on:
+  push:
+    branches: main
+  pull_request:
+    branches: main
+jobs:
+  first_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+      - name: list files
+        run: ls -la
+      - name: Run shell script
+         run: ls -la
+          echo "Hello, World!"
+          # Add your shell script commands here
